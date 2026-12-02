@@ -1,0 +1,202 @@
+{
+  "versao_formato": 1,
+  "fonte_proxima_posicao": 90000,
+  "lotes": [
+    {
+      "arquivo": "data/raw/lote_0001.csv",
+      "sha256": "8ac2625089e2c25cb4c47471bd5b63b7f5d83ed22efa1a69b343b3d129b06549",
+      "linhas": 30000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        0,
+        30000
+      ],
+      "recebido_em": "2026-11-10T02:15:31Z",
+      "recebido_no_ciclo": null,
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0001-20261119T181544Z",
+      "incorporado_em": "2026-11-19T18:16:00Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0002.csv",
+      "sha256": "ee432a45519014633f89289ca1966fb245cdf22696b706b3151299d410cf013c",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        30000,
+        35000
+      ],
+      "recebido_em": "2026-11-20T17:47:40Z",
+      "recebido_no_ciclo": "c0002-20261120T174720Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0002-20261120T174720Z",
+      "incorporado_em": "2026-11-20T17:47:40Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0003.csv",
+      "sha256": "439c25818792148f0e9774902ea4688e62f232eec1f8c5eae3a0d19a8de062ce",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        35000,
+        40000
+      ],
+      "recebido_em": "2026-11-21T16:47:09Z",
+      "recebido_no_ciclo": "c0003-20261121T164655Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0003-20261121T164655Z",
+      "incorporado_em": "2026-11-21T16:47:09Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0004.csv",
+      "sha256": "796a2279f4b2b110b937babb0d3c899ebb0b7ae842cf5547e9ac9fcdbc585b93",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        40000,
+        45000
+      ],
+      "recebido_em": "2026-11-22T17:08:53Z",
+      "recebido_no_ciclo": "c0004-20261122T170836Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0004-20261122T170836Z",
+      "incorporado_em": "2026-11-22T17:08:53Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0005.csv",
+      "sha256": "547748d500f926451f80d9cd2084222a95b64154348d374c6124388e1459135b",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        45000,
+        50000
+      ],
+      "recebido_em": "2026-11-23T21:17:32Z",
+      "recebido_no_ciclo": "c0005-20261123T211722Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0005-20261123T211722Z",
+      "incorporado_em": "2026-11-23T21:17:32Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0006.csv",
+      "sha256": "933fa538200906d78d40ce3415f1cb72a9526d9a20385431909cd54cede59f34",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        50000,
+        55000
+      ],
+      "recebido_em": "2026-11-24T20:09:38Z",
+      "recebido_no_ciclo": "c0006-20261124T200921Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0006-20261124T200921Z",
+      "incorporado_em": "2026-11-24T20:09:38Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0007.csv",
+      "sha256": "220ff0ff6a0aca7ed57804fd2f4378d4bbfcbd1f878bfc1fc029c190184fbb21",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        55000,
+        60000
+      ],
+      "recebido_em": "2026-11-25T19:15:06Z",
+      "recebido_no_ciclo": "c0007-20261125T191453Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0007-20261125T191453Z",
+      "incorporado_em": "2026-11-25T19:15:06Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0008.csv",
+      "sha256": "769507cbbbded4a7dc5b6b147a3f8d0fdaf7e74fae6440718453acb09072849f",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        60000,
+        65000
+      ],
+      "recebido_em": "2026-11-26T19:00:00Z",
+      "recebido_no_ciclo": "c0008-20261126T185946Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0008-20261126T185946Z",
+      "incorporado_em": "2026-11-26T19:00:00Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0009.csv",
+      "sha256": "863f818638588d99e66d10a71c9338f57d4a96566004cfeb1193afb6f680218b",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        65000,
+        70000
+      ],
+      "recebido_em": "2026-11-27T18:57:00Z",
+      "recebido_no_ciclo": "c0009-20261127T185643Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0009-20261127T185643Z",
+      "incorporado_em": "2026-11-27T18:57:00Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0010.csv",
+      "sha256": "b6a037dc4aca9a4fc4ef1954dfde4c25069b7214a139f70aaeaa89136dfb4178",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        70000,
+        75000
+      ],
+      "recebido_em": "2026-11-28T17:31:22Z",
+      "recebido_no_ciclo": "c0010-20261128T173108Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0010-20261128T173108Z",
+      "incorporado_em": "2026-11-28T17:31:22Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0011.csv",
+      "sha256": "2cc55dd8820cf503004550eb3e229b912dc1de296e03c1ff7446c5395fd269d7",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        75000,
+        80000
+      ],
+      "recebido_em": "2026-11-29T17:46:42Z",
+      "recebido_no_ciclo": "c0011-20261129T174630Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0011-20261129T174630Z",
+      "incorporado_em": "2026-11-29T17:46:42Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0012.csv",
+      "sha256": "87ccf5dd3917d19fe67fa1c366422dd9fa7b1b65d70e55892d7861bee4bb1b42",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        80000,
+        85000
+      ],
+      "recebido_em": "2026-11-30T22:30:21Z",
+      "recebido_no_ciclo": "c0012-20261130T223005Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0012-20261130T223005Z",
+      "incorporado_em": "2026-11-30T22:30:21Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0013.csv",
+      "sha256": "571387e8830890ae314053a3542641e7f0dde4e67279ea33c1aa3800334b8f34",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        85000,
+        90000
+      ],
+      "recebido_em": "2026-12-02T06:52:49Z",
+      "recebido_no_ciclo": "c0013-20261202T065235Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0013-20261202T065235Z",
+      "incorporado_em": "2026-12-02T06:52:49Z"
+    }
+  ],
+  "data_version_atual": "dv013-813fada7"
+}

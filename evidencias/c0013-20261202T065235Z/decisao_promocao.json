@@ -1,0 +1,122 @@
+{
+  "cycle_id": "c0013-20261202T065235Z",
+  "data_version": "dv013-813fada7",
+  "eleicao": {
+    "vencedor": "modelo_b",
+    "algoritmo_vencedor": "xgboost",
+    "perdedor": "modelo_a",
+    "algoritmo_perdedor": "random_forest",
+    "media_vencedor": 0.7609459713865164,
+    "media_perdedor": 0.7350697682322014,
+    "desvio_vencedor": 0.008451748035053518,
+    "motivo": "maior média de f1_macro na validação cruzada (Δ=0.0259)"
+  },
+  "decisao": {
+    "decisao": "manter",
+    "motivo": "supera_vigente: Δ=-0.0049 (desafiante 0.7655 x vigente 0.7703); limiar 0.002",
+    "metrica": "f1_macro",
+    "direcao": "maximizar",
+    "valor_desafiante": 0.7654561373007199,
+    "valor_vigente": 0.7703243629363626,
+    "delta": -0.004868225635642709,
+    "limiar": 0.002,
+    "checagens": [
+      {
+        "regra": "integridade_cycle_id",
+        "ok": true,
+        "detalhe": "votação, treinos e decisão com o mesmo cycle_id"
+      },
+      {
+        "regra": "integridade_data_version",
+        "ok": true,
+        "detalhe": "data_version dv013-813fada7 em todas as etapas e no registro de lotes"
+      },
+      {
+        "regra": "integridade_dois_candidatos",
+        "ok": true,
+        "detalhe": "runs de treino no MLflow para o ciclo: ['random_forest', 'xgboost']"
+      },
+      {
+        "regra": "integridade_mesmas_features",
+        "ok": true,
+        "detalhe": "modelos A e B usam exatamente as features eleitas no ciclo"
+      },
+      {
+        "regra": "integridade_vigente",
+        "ok": true,
+        "detalhe": "vigente v0003 carregado e hash conferido"
+      },
+      {
+        "regra": "metrica_finita",
+        "ok": true,
+        "detalhe": "f1_macro do desafiante = 0.7654561373007199"
+      },
+      {
+        "regra": "piso_metrica_principal",
+        "ok": true,
+        "detalhe": "f1_macro=0.7655 vs piso 0.7"
+      },
+      {
+        "regra": "recall_minimo_por_classe",
+        "ok": true,
+        "detalhe": "menor recall por classe=0.7170 vs mínimo 0.5"
+      },
+      {
+        "regra": "supera_vigente",
+        "ok": false,
+        "detalhe": "Δ=-0.0049 (desafiante 0.7655 x vigente 0.7703); limiar 0.002"
+      }
+    ],
+    "run_id_promocao": "dd632d16594f4918b6f5d9903f3a5e4c"
+  },
+  "metricas_validacao": {
+    "desafiante": {
+      "f1_macro": 0.7654561373007199,
+      "accuracy": 0.7567304086989126,
+      "balanced_accuracy": 0.817884048595417,
+      "precision_macro": 0.7499222171183539,
+      "recall_macro": 0.817884048595417,
+      "log_loss": 0.5265179872512817,
+      "f1_benign": 0.80970625798212,
+      "recall_benign": 0.7169512608843153,
+      "f1_defacement": 0.8104089219330854,
+      "recall_defacement": 0.8755020080321285,
+      "f1_phishing": 0.5353226676253819,
+      "recall_phishing": 0.7719025401762571,
+      "f1_malware": 0.9063867016622922,
+      "recall_malware": 0.9071803852889667
+    },
+    "perdedor": {
+      "f1_macro": 0.7286374649758219,
+      "accuracy": 0.7131608548931384,
+      "balanced_accuracy": 0.7730956831498246,
+      "precision_macro": 0.7271064087949979,
+      "recall_macro": 0.7730956831498246,
+      "log_loss": 0.6713728416657117,
+      "f1_benign": 0.7737462744589867,
+      "recall_benign": 0.675223340495307,
+      "f1_defacement": 0.7459658828953435,
+      "recall_defacement": 0.8122489959839357,
+      "f1_phishing": 0.4917298414886285,
+      "recall_phishing": 0.7397615344738206,
+      "f1_malware": 0.903107861060329,
+      "recall_malware": 0.8651488616462347
+    },
+    "vigente": {
+      "f1_macro": 0.7703243629363626,
+      "accuracy": 0.7656542932133483,
+      "balanced_accuracy": 0.8162687166787487,
+      "precision_macro": 0.7556317767098119,
+      "recall_macro": 0.8162687166787487,
+      "log_loss": 0.5121442675590515,
+      "f1_benign": 0.8179066834804539,
+      "recall_benign": 0.7334614949677711,
+      "f1_defacement": 0.8247663551401869,
+      "recall_defacement": 0.8860441767068273,
+      "f1_phishing": 0.5365944042986844,
+      "recall_phishing": 0.7506480041472265,
+      "f1_malware": 0.9020300088261254,
+      "recall_malware": 0.8949211908931699
+    }
+  }
+}
