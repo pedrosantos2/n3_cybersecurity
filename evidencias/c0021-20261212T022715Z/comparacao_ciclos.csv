@@ -1,0 +1,22 @@
+cycle_id,data_version,gatilho,lotes_incorporados,n_features,features_entraram,features_sairam,algoritmo_vencedor,cv_vencedor,metrica_desafiante_validacao,metrica_vigente_validacao,delta,decisao,versao_vigente_apos
+c0001-20261119T181544Z,dv001-98e802be,schedule,lote_0001,30,(primeiro ciclo),,xgboost,0.750604,0.749259,,,promover,v0001
+c0002-20261120T174720Z,dv002-ef484fad,schedule,lote_0002,30,host_length,num_question,xgboost,0.754562,0.768203,0.753174,0.01503,promover,v0002
+c0003-20261121T164655Z,dv003-87c663bd,schedule,lote_0003,31,num_question,,xgboost,0.755222,0.76283,0.764468,-0.001638,manter,v0002
+c0004-20261122T170836Z,dv004-e76b61ae,schedule,lote_0004,30,,has_exec_extension,xgboost,0.760097,0.761817,0.765063,-0.003246,manter,v0002
+c0005-20261123T211722Z,dv005-e930a6b0,schedule,lote_0005,29,has_exec_extension,"num_hyphen,num_suspicious_words",xgboost,0.763761,0.758789,0.764522,-0.005733,manter,v0002
+c0006-20261124T200921Z,dv006-f2efc620,schedule,lote_0006,31,"num_hyphen,num_suspicious_words",,xgboost,0.761101,0.773566,0.767337,0.006229,promover,v0003
+c0007-20261125T191453Z,dv007-9f944e58,schedule,lote_0007,30,,num_question,xgboost,0.759434,0.770153,0.773649,-0.003497,manter,v0003
+c0008-20261126T185946Z,dv008-b8cc0f28,schedule,lote_0008,29,,host_length,xgboost,0.758012,0.755918,0.77106,-0.015142,manter,v0003
+c0009-20261127T185643Z,dv009-d59b5486,schedule,lote_0009,29,,,xgboost,0.7599,0.759396,0.770528,-0.011132,manter,v0003
+c0010-20261128T173108Z,dv010-04b1b171,schedule,lote_0010,28,,num_suspicious_words,xgboost,0.76004,0.756196,0.771734,-0.015537,manter,v0003
+c0011-20261129T174630Z,dv011-57010312,schedule,lote_0011,31,"ext_html,num_question,num_suspicious_words",,xgboost,0.764128,0.76483,0.771196,-0.006365,manter,v0003
+c0012-20261130T223005Z,dv012-5f7dcfe2,schedule,lote_0012,30,host_length,"ext_html,num_question",xgboost,0.761602,0.770465,0.770738,-0.000273,manter,v0003
+c0013-20261202T065235Z,dv013-813fada7,schedule,lote_0013,30,"ext_html,num_question","num_hyphen,num_suspicious_words",xgboost,0.760946,0.765456,0.770324,-0.004868,manter,v0003
+c0014-20261203T113004Z,dv014-b3ee71f7,schedule,lote_0014,30,"num_hyphen,num_suspicious_words","ext_html,num_question",xgboost,0.760229,0.766496,0.770476,-0.00398,manter,v0003
+c0015-20261205T175708Z,dv015-c5f381a3,schedule,lote_0015,31,ext_html,,xgboost,0.765102,0.770489,0.769963,0.000526,manter,v0003
+c0016-20261206T175159Z,dv016-86d46244,schedule,lote_0016,30,num_question,"ext_html,host_length",xgboost,0.766,0.760525,0.769562,-0.009037,manter,v0003
+c0017-20261207T225032Z,dv017-5105c6ea,schedule,lote_0017,29,,num_question,xgboost,0.764688,0.761932,0.770178,-0.008245,manter,v0003
+c0018-20261208T212106Z,dv018-52689952,schedule,lote_0018,29,host_length,num_hyphen,xgboost,0.762269,0.763818,0.769811,-0.005994,manter,v0003
+c0019-20261210T000350Z,dv019-abfd8116,schedule,lote_0019,30,num_hyphen,,xgboost,0.767806,0.769625,0.768638,0.000986,manter,v0003
+c0020-20261211T023529Z,dv020-24a7177e,schedule,lote_0020,29,,num_hyphen,xgboost,0.765833,0.762917,0.769449,-0.006532,manter,v0003
+c0021-20261212T022715Z,dv021-1f6036aa,schedule,lote_0021,30,"num_hyphen,num_question",has_exec_extension,xgboost,0.768776,0.766003,0.769074,-0.003071,manter,v0003
