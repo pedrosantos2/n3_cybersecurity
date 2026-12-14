@@ -1,0 +1,2 @@
+lote,linhas,proporcao_validas,duplicadas_no_lote,aprovado
+data/raw/lote_0023.csv,5000,0.9998,6,True

@@ -1,0 +1,15 @@
+,antes,depois
+linhas,140000.0,138575.0
+url_ausente,0.0,0.0
+alvo_ausente,0.0,0.0
+url_vazia,0.0,0.0
+espacos_nas_bordas,3.0,0.0
+rotulo_invalido,0.0,0.0
+linhas_duplicadas,1424.0,0.0
+urls_repetidas,1424.0,0.0
+urls_com_rotulos_conflitantes,0.0,0.0
+comprimento_mediano,47.0,47.0
+comprimento_p99,231.0,231.0
+comprimento_maximo,2081.0,1779.0
+outliers_comprimento_iqr3,1855.0,1942.0
+acima_comprimento_maximo,1.0,0.0
