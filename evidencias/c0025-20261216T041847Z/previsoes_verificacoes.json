@@ -1,0 +1,50 @@
+{
+  "cycle_id": "c0025-20261216T041847Z",
+  "metricas_teste": {
+    "f1_macro": 0.773368899587571,
+    "accuracy": 0.7590931405364395,
+    "balanced_accuracy": 0.8308793747021553,
+    "precision_macro": 0.7582868525327365,
+    "recall_macro": 0.8308793747021553,
+    "log_loss": 0.5075977444648743,
+    "f1_benign": 0.8098752282410225,
+    "recall_benign": 0.7107564932897109,
+    "f1_defacement": 0.8209944751381215,
+    "recall_defacement": 0.8924924924924925,
+    "f1_phishing": 0.5434373037471216,
+    "recall_phishing": 0.8032178217821783,
+    "f1_malware": 0.9191685912240185,
+    "recall_malware": 0.9170506912442397
+  },
+  "verificacoes": [
+    {
+      "verificacao": "votação refeita neste ciclo",
+      "ok": true
+    },
+    {
+      "verificacao": "dois algoritmos distintos treinados neste ciclo",
+      "ok": true
+    },
+    {
+      "verificacao": "decisão automática registrada (promover/manter)",
+      "ok": true
+    },
+    {
+      "verificacao": "mesmo cycle_id/data_version em todas as etapas",
+      "ok": true
+    },
+    {
+      "verificacao": "features do bundle = features do manifesto",
+      "ok": true
+    },
+    {
+      "verificacao": "MLflow (alias vigente) e bundle prevêem igual",
+      "ok": true
+    },
+    {
+      "verificacao": "previsões geradas para registros não usados na escolha",
+      "ok": true
+    }
+  ],
+  "vigente": "v0004"
+}
