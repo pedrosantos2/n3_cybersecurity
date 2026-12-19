@@ -1,0 +1,22 @@
+{
+  "cycle_id": "c0029-20261219T145913Z",
+  "sequencial": 29,
+  "iniciado_em": "2026-12-19T14:59:13Z",
+  "gatilho": "schedule",
+  "github": {
+    "evento": "schedule",
+    "run_id": "50501842872",
+    "run_attempt": "1",
+    "run_url": "https://github.com/pedrosantos2/n3_cybersecurity/actions/runs/50501842872",
+    "workflow": "pipeline-mlops",
+    "ref": "refs/heads/main",
+    "sha": "48de981e0363d1337e853d704350b52079518f59",
+    "agendamento_cron": "17 9 * * *"
+  },
+  "git_commit": "48de981e0363d1337e853d704350b52079518f59",
+  "data_version": "dv029-812eaafe",
+  "mlflow_run_pai": "7341a7ab46fd4cfa8f63d3c2cc15ffbd",
+  "status": "em_execucao",
+  "dir_evidencias": "evidencias/c0029-20261219T145913Z",
+  "etapas": {}
+}
