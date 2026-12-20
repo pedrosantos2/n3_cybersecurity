@@ -1,0 +1,137 @@
+{
+  "antes": {
+    "linhas": 175000,
+    "url_ausente": 0,
+    "alvo_ausente": 0,
+    "url_vazia": 0,
+    "espacos_nas_bordas": 3,
+    "rotulo_invalido": 0,
+    "linhas_duplicadas": 1910,
+    "urls_repetidas": 1911,
+    "urls_com_rotulos_conflitantes": 1,
+    "comprimento_mediano": 47.0,
+    "comprimento_p99": 231.0,
+    "comprimento_maximo": 2081,
+    "outliers_comprimento_iqr3": 2334,
+    "acima_comprimento_maximo": 1,
+    "distribuicao_classes": {
+      "benign": 115332,
+      "defacement": 25729,
+      "phishing": 25233,
+      "malware": 8706
+    }
+  },
+  "depois": {
+    "linhas": 173087,
+    "url_ausente": 0,
+    "alvo_ausente": 0,
+    "url_vazia": 0,
+    "espacos_nas_bordas": 0,
+    "rotulo_invalido": 0,
+    "linhas_duplicadas": 0,
+    "urls_repetidas": 0,
+    "urls_com_rotulos_conflitantes": 0,
+    "comprimento_mediano": 47.0,
+    "comprimento_p99": 232.0,
+    "comprimento_maximo": 1779,
+    "outliers_comprimento_iqr3": 2454,
+    "acima_comprimento_maximo": 0,
+    "distribuicao_classes": {
+      "benign": 115322,
+      "defacement": 25642,
+      "phishing": 25231,
+      "malware": 6892
+    }
+  },
+  "acoes": [
+    {
+      "acao": "remover_ausentes",
+      "removidos": 0,
+      "restantes": 175000,
+      "justificativa": "Sem URL ou sem rótulo não há como extrair atributos nem supervisionar."
+    },
+    {
+      "acao": "normalizar_e_remover_vazias",
+      "removidos": 0,
+      "restantes": 175000,
+      "justificativa": "Espaços nas bordas são ruído de coleta; URL vazia é inválida."
+    },
+    {
+      "acao": "remover_rotulos_invalidos",
+      "removidos": 0,
+      "restantes": 175000,
+      "justificativa": "Somente as classes previstas no problema: ['benign', 'defacement', 'phishing', 'malware']."
+    },
+    {
+      "acao": "remover_urls_corrompidas",
+      "removidos": 1,
+      "restantes": 174999,
+      "justificativa": "URLs acima de 2048 caracteres excedem limites práticos de navegadores/servidores e indicam registros concatenados. Demais outliers são mantidos (URLs longas são informativas) e tratados por winsorização ajustada no treino."
+    },
+    {
+      "acao": "remover_conflitos_de_rotulo",
+      "removidos": 2,
+      "restantes": 174997,
+      "justificativa": "A mesma URL com rótulos diferentes é inconsistente (rótulo não confiável)."
+    },
+    {
+      "acao": "remover_duplicadas",
+      "removidos": 1910,
+      "restantes": 173087,
+      "justificativa": "Cada URL entra uma única vez; mantém a ocorrência do lote mais antigo."
+    }
+  ],
+  "particoes": {
+    "treino": 121170,
+    "teste": 26110,
+    "validacao": 25807
+  },
+  "particao_x_classe": {
+    "teste": {
+      "benign": 17427,
+      "defacement": 3900,
+      "malware": 999,
+      "phishing": 3784
+    },
+    "treino": {
+      "benign": 80720,
+      "defacement": 17929,
+      "malware": 4857,
+      "phishing": 17664
+    },
+    "validacao": {
+      "benign": 17175,
+      "defacement": 3813,
+      "malware": 1036,
+      "phishing": 3783
+    }
+  },
+  "vies_coleta": {
+    "benign": {
+      "com_esquema": 0.081,
+      "https": 0.004,
+      "www": 0.03,
+      "barra_final_dominio": 0.995
+    },
+    "defacement": {
+      "com_esquema": 1.0,
+      "https": 0.0,
+      "www": 0.7,
+      "barra_final_dominio": NaN
+    },
+    "malware": {
+      "com_esquema": 0.954,
+      "https": 0.257,
+      "www": 0.054,
+      "barra_final_dominio": 0.026
+    },
+    "phishing": {
+      "com_esquema": 0.268,
+      "https": 0.077,
+      "www": 0.39,
+      "barra_final_dominio": 0.075
+    }
+  },
+  "n_features_brutas": 39,
+  "n_colunas_transformadas": 55
+}
