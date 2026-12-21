@@ -1,0 +1,123 @@
+{
+  "cycle_id": "c0031-20261221T185530Z",
+  "sequencial": 31,
+  "iniciado_em": "2026-12-21T18:55:30Z",
+  "gatilho": "schedule",
+  "github": {
+    "evento": "schedule",
+    "run_id": "50874300594",
+    "run_attempt": "1",
+    "run_url": "https://github.com/pedrosantos2/n3_cybersecurity/actions/runs/50874300594",
+    "workflow": "pipeline-mlops",
+    "ref": "refs/heads/main",
+    "sha": "87a1ba38dc92703933a87b7bee41653ed68ce35d",
+    "agendamento_cron": "17 9 * * *"
+  },
+  "git_commit": "87a1ba38dc92703933a87b7bee41653ed68ce35d",
+  "data_version": "dv031-f80e98d3",
+  "mlflow_run_pai": "1b6ee644aaaa4e8c967357aa07e86cd5",
+  "status": "concluido",
+  "dir_evidencias": "evidencias/c0031-20261221T185530Z",
+  "etapas": {
+    "01_etl": {
+      "concluida_em": "2026-12-21T18:55:54Z",
+      "cycle_id": "c0031-20261221T185530Z",
+      "data_version": "dv031-f80e98d3",
+      "run_id": "b2f0e406dc4a49d1bc79c4f3592a671a",
+      "registros": 178013,
+      "registros_novos": 4926,
+      "lotes_novos": [
+        "lote_0031"
+      ],
+      "particoes": {
+        "treino": 124580,
+        "teste": 26884,
+        "validacao": 26549
+      }
+    },
+    "02_votacao": {
+      "concluida_em": "2026-12-21T19:00:29Z",
+      "cycle_id": "c0031-20261221T185530Z",
+      "data_version": "dv031-f80e98d3",
+      "run_id": "bd7ef419414141f5896bf933b0f1a480",
+      "features_eleitas": [
+        "kw_cms",
+        "num_params",
+        "num_path_tokens",
+        "ratio_digits",
+        "num_letters",
+        "ratio_letters",
+        "url_length",
+        "num_slash",
+        "tld_com",
+        "num_special",
+        "num_ampersand",
+        "has_query",
+        "path_length",
+        "ratio_special",
+        "path_depth",
+        "has_exec_extension",
+        "has_ip",
+        "num_equal",
+        "num_digits",
+        "query_length",
+        "digits_in_host",
+        "num_hyphen",
+        "entropy",
+        "kw_malware",
+        "num_dots",
+        "num_question",
+        "tld_ip",
+        "host_length",
+        "ext_php",
+        "num_suspicious_words",
+        "ext_html",
+        "longest_token"
+      ]
+    },
+    "03_treino": {
+      "concluida_em": "2026-12-21T19:01:18Z",
+      "cycle_id": "c0031-20261221T185530Z",
+      "data_version": "dv031-f80e98d3",
+      "run_ids": {
+        "modelo_a": "cb54d53c52bc4c9abce5cbbaa24792e6",
+        "modelo_b": "28d3b7a4504e486d9bab3969391ef5f3"
+      },
+      "algoritmos": {
+        "modelo_a": "random_forest",
+        "modelo_b": "xgboost"
+      }
+    },
+    "04_promocao": {
+      "concluida_em": "2026-12-21T19:01:24Z",
+      "cycle_id": "c0031-20261221T185530Z",
+      "data_version": "dv031-f80e98d3",
+      "run_id": "803d6872da1a4441a38f831e11c30fe6",
+      "decisao": "promover",
+      "versao_vigente": "v0005"
+    },
+    "05_previsoes": {
+      "concluida_em": "2026-12-21T19:01:32Z",
+      "cycle_id": "c0031-20261221T185530Z",
+      "data_version": "dv031-f80e98d3",
+      "run_id": "f74d7252a8804540b0afcbfbfeb57c94",
+      "metricas_teste": {
+        "f1_macro": 0.7787270485730042,
+        "accuracy": 0.7643951792887963,
+        "balanced_accuracy": 0.836817987770153,
+        "precision_macro": 0.7626502587467865,
+        "recall_macro": 0.836817987770153,
+        "log_loss": 0.5036118030548096,
+        "f1_benign": 0.8134785784609522,
+        "recall_benign": 0.714556714835686,
+        "f1_defacement": 0.8294644909216272,
+        "recall_defacement": 0.8982080637132902,
+        "f1_phishing": 0.5535977779706622,
+        "recall_phishing": 0.8143513789581205,
+        "f1_malware": 0.9183673469387755,
+        "recall_malware": 0.9201557935735151
+      }
+    }
+  },
+  "concluido_em": "2026-12-21T19:01:32Z"
+}
