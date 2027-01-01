@@ -1,6 +1,6 @@
 {
   "versao_formato": 1,
-  "fonte_proxima_posicao": 230000,
+  "fonte_proxima_posicao": 235000,
   "lotes": [
     {
       "arquivo": "data/raw/lote_0001.csv",
@@ -616,7 +616,22 @@
       "status": "incorporado",
       "incorporado_no_ciclo": "c0041-20261231T171010Z",
       "incorporado_em": "2026-12-31T17:10:27Z"
+    },
+    {
+      "arquivo": "data/raw/lote_0042.csv",
+      "sha256": "3565df3dd3c5262a023a6b1ea55c8c860056a6d4caadf0b255e652b6e3c9849d",
+      "linhas": 5000,
+      "origem": "simulacao_fonte_publica",
+      "posicao_fonte": [
+        230000,
+        235000
+      ],
+      "recebido_em": "2027-01-01T17:21:43Z",
+      "recebido_no_ciclo": "c0042-20270101T172129Z",
+      "status": "incorporado",
+      "incorporado_no_ciclo": "c0042-20270101T172129Z",
+      "incorporado_em": "2027-01-01T17:21:43Z"
     }
   ],
-  "data_version_atual": "dv041-340e2a0b"
+  "data_version_atual": "dv042-e70a9f66"
 }
